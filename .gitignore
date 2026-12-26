@@ -1,0 +1,17 @@
+# outputs
+number_Plate.txt
+*_tracked.mp4
+*.asv
+# private or course material
+*.pdf
+*.zip
+*.jpg
+*.JPG
+*.jpeg
+*.MOV
+*.mp4
+*.avi
+p1/
+p2/
+p3/
+p5/
