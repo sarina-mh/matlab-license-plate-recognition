@@ -23,10 +23,5 @@ Run a script and choose your own image or video when asked.
 
 ## Known limitations
 
-- `p3.m` needs `blue_template.png` and `p4.m` needs `blue_template_2.png`
-  (a crop of the blue strip on a plate). Neither is included.
-- `train.m` and `train2.m` need the original character images, which are not
-  included. `train2.m` expects them in `p2/Map Set`.
-- `mysegmentation` and `myremoveobject` rely on `bwconncomp`.
 - In `p4.m`, speed is overestimated after missed frames, camera shake causes
   false detections, and plate reading is unreliable on small plates.
